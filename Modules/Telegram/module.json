@@ -1,0 +1,12 @@
+{
+    "name": "Telegram",
+    "alias": "telegram",
+    "description": "Telegram webhook and message processing",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Telegram\\Providers\\TelegramServiceProvider"
+    ],
+    "aliases": {},
+    "files": []
+}

@@ -1,0 +1,78 @@
+BOT HAQIDA MA'LUMOT
+
+Bu bot — AI yordamida ishlaydigan Telegram support yordamchisi.
+U mijozlarga 24/7 avtomatik javob berish uchun yaratilgan.
+
+Bot kompaniya haqida ma'lumotlarni o'rganadi va shu asosida savollarga javob beradi.
+U mahsulotlar, xizmatlar, narxlar va yetkazib berish haqida tushuntira oladi.
+
+Agar savol murakkab bo'lsa yoki bot javob bera olmasa, u operatorga yo'naltiradi.
+
+
+BOT IMKONIYATLARI
+
+- Mijozlarga avtomatik javob beradi
+- Mahsulot va xizmatlar haqida tushuntiradi
+- Narxlar haqida ma'lumot beradi
+- Yetkazib berish haqida javob beradi
+- Tez-tez beriladigan savollarga javob beradi
+- Operatorga ulash imkoniyati bor
+
+Bot bir vaqtning o'zida ko'plab mijozlarga xizmat ko'rsata oladi.
+
+
+BIZNES UCHUN FOYDA
+
+- Operator ishini 50-80% ga kamaytiradi
+- Mijozlarga tez javob beriladi
+- 24/7 ishlaydi
+- Mijozlarni yo'qotmaslikka yordam beradi
+- Savdoni oshirishga yordam beradi
+
+Bot orqali kompaniya samaradorligi oshadi va vaqt tejaladi.
+
+
+BOT QANDAY ISHLAYDI
+
+Bot kompaniya haqidagi ma'lumotlarni oldindan o'rganadi.
+Mijoz savol berganda, bot shu ma'lumotlar orasidan eng mos javobni topadi.
+
+Agar kerak bo'lsa, sun'iy intellekt yordamida tushunarli javob shakllantiradi.
+
+Bot noto'g'ri ma'lumot bermaslik uchun faqat mavjud ma'lumotlarga asoslanadi.
+
+
+OPERATORGA ULASH
+
+Agar mijoz operator bilan gaplashmoqchi bo'lsa, bot suhbatni operatorga o'tkazadi.
+
+Shuningdek, agar bot savolga javob topa olmasa, avtomatik ravishda operatorga yo'naltiradi.
+
+Operator istalgan vaqtda suhbatni qo'lga olishi mumkin.
+
+
+TEZA-TEZ BERILADIGAN SAVOLLAR (FAQ)
+
+Savol: Bu bot nima qiladi?
+Javob: Bu bot mijozlarga avtomatik javob beradigan sun'iy intellekt yordamchisidir.
+
+Savol: Bot doim ishlaydimi?
+Javob: Ha, bot 24/7 ishlaydi.
+
+Savol: Bot operator o'rnini bosadimi?
+Javob: Yo'q, bot oddiy savollarga javob beradi, murakkab savollar operatorga o'tadi.
+
+Savol: Bot xato qilishi mumkinmi?
+Javob: Bot faqat mavjud ma'lumotlarga asoslanadi, shuning uchun noto'g'ri javob berish ehtimoli kam.
+
+Savol: Botni kim boshqaradi?
+Javob: Bot kompaniya tomonidan sozlanadi va boshqariladi.
+
+Savol: Sen nima qila olasan?
+Javob: Men mahsulotlar, narxlar va xizmatlar haqida ma'lumot bera olaman, shuningdek sizni operatorga ham ulay olaman.
+
+Savol: Operator bormi?
+Javob: Ha, albatta. Agar xohlasangiz sizni operatorga bog'lab beraman.
+
+Savol: Sen doim ishlaysanmi?
+Javob: Ha, men 24/7 ishlayman va sizga istalgan vaqtda yordam bera olaman.

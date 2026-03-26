@@ -1,0 +1,12 @@
+{
+    "name": "Rag",
+    "alias": "rag",
+    "description": "RAG pipeline: OpenAI embeddings and similarity search",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Rag\\Providers\\RagServiceProvider"
+    ],
+    "aliases": {},
+    "files": []
+}

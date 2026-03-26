@@ -1,0 +1,100 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: supportbot-app
+    restart: unless-stopped
+    environment:
+      HOME: /var/www/html
+    volumes:
+      - .:/var/www/html
+    networks:
+      - supportbot
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    depends_on:
+      pgsql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+
+  queue:
+    image: supportbot-app
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      HOME: /var/www/html
+    volumes:
+      - .:/var/www/html
+    networks:
+      - supportbot
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    depends_on:
+      pgsql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    # Default navbat: .env dagi QUEUE_CONNECTION (odatda redis)
+    command: >
+      php artisan queue:work
+      --sleep=3
+      --tries=1
+      --max-time=3600
+      --no-interaction
+
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-9080}:80"
+    volumes:
+      - .:/var/www/html
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - supportbot
+    depends_on:
+      - app
+
+  pgsql:
+    image: pgvector/pgvector:pg15
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: "${DB_DATABASE}"
+      POSTGRES_USER: "${DB_USERNAME}"
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+    ports:
+      - "${FORWARD_DB_PORT:-54330}:5432"
+    volumes:
+      - pgsql_data:/var/lib/postgresql/data
+    networks:
+      - supportbot
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    ports:
+      - "${FORWARD_REDIS_PORT:-63800}:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - supportbot
+    command: redis-server --appendonly yes
+
+networks:
+  supportbot:
+    driver: bridge
+
+volumes:
+  pgsql_data:
+  redis_data:
